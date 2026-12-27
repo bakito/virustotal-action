@@ -1,6 +1,6 @@
 module github.com/bakito/virustotal-action
 
-go 1.27.1
+go 1.27.5
 
 require (
 	github.com/VirusTotal/vt-go v1.1.0
