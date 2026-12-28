@@ -157,41 +157,41 @@
         }
       }
     },
-    "upx@5.3.0": {
-      "last_modified": "2026-12-05T08:39:45Z",
-      "resolved": "github:NixOS/nixpkgs/81aaf405385a4a2b475fa9983647adf5e057f87b#upx",
+    "upx@5.3.1": {
+      "last_modified": "2026-12-26T05:38:13Z",
+      "resolved": "github:NixOS/nixpkgs/dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0#upx",
       "source": "devbox-search",
-      "version": "5.3.0",
+      "version": "5.3.1",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/f6jmbys926fd1k97w8c4lwy03pya8m4m-upx-5.3.0",
+              "path": "/nix/store/9760yghjhvva2yph422532av4g44gx05-upx-5.3.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/f6jmbys926fd1k97w8c4lwy03pya8m4m-upx-5.3.0"
+          "store_path": "/nix/store/9760yghjhvva2yph422532av4g44gx05-upx-5.3.1"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/76z3hpsykiijbmwmi38qj9p5chpdpkhi-upx-5.3.0",
+              "path": "/nix/store/ys8w3x2gnx6xqi72y7qw9147m98g36c9-upx-5.3.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/76z3hpsykiijbmwmi38qj9p5chpdpkhi-upx-5.3.0"
+          "store_path": "/nix/store/ys8w3x2gnx6xqi72y7qw9147m98g36c9-upx-5.3.1"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/cyng74q3h1bay45xmrccx4plffjv1mbd-upx-5.3.0",
+              "path": "/nix/store/wir2bwhivjz713lak0m6qdj9f0nr1gz2-upx-5.3.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/cyng74q3h1bay45xmrccx4plffjv1mbd-upx-5.3.0"
+          "store_path": "/nix/store/wir2bwhivjz713lak0m6qdj9f0nr1gz2-upx-5.3.1"
         }
       }
     }
